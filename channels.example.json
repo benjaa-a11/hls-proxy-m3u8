@@ -1,0 +1,12 @@
+[
+  {
+    "id": "EJEMPLO_CANAL_1",
+    "name": "Canal de Ejemplo 1",
+    "url": "https://example.com/stream1.m3u8"
+  },
+  {
+    "id": "EJEMPLO_CANAL_2",
+    "name": "Canal de Ejemplo 2",
+    "url": "https://example.com/stream2.m3u8"
+  }
+]
